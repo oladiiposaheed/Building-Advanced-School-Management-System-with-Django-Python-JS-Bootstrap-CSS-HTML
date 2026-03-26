@@ -1,0 +1,301 @@
+/* BODY STYLES - Page background and layout     */
+
+body {
+    background-color: #f5f5ff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* REGISTRATION CONTAINER - Centers the form    */
+.register-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.register-card {
+    max-width: 500px;
+    width: 100%;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    padding: 30px;
+}
+
+/* HEADER STYLES - Title and description        */
+.register-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.register-header h1 {
+    font-size: 24px;
+    color: #333;
+    margin: 0 0 10px 0;
+}
+
+.register-header p {
+    color: #666;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* FORM GROUP - Container for each form field   */
+.form-group {
+    margin-bottom: 20px;
+    }
+
+    .form-group label {
+        font-weight: 500;
+        margin-bottom: 5px;
+        display: block;
+        color: #333;
+    }
+
+
+/* FORM INPUTS - Text fields, selects, textarea */
+.form-control {
+    /* Takes full width of parent */
+    width: 100%;
+    
+    /* Space inside the input */
+    padding: 10px;
+    
+    /* Light gray border */
+    border: 1px solid #ddd;
+    
+    /* Slightly rounded corners */
+    border-radius: 5px;
+    
+    /* Standard font size */
+    font-size: 14px;
+    
+    /* Consistent box sizing */
+    box-sizing: border-box;
+}
+
+/* FORM INPUT FOCUS - When user clicks on input */
+.form-control:focus {
+    /* Removes default blue outline */
+    outline: none;
+    
+    /* Blue border when focused */
+    border-color: #007bff;
+    
+    /* Subtle glow effect */
+    box-shadow: 0 0 5px rgba(0,123,255,0.3);
+}
+
+/* ERROR MESSAGES - Validation errors           */
+.errorlist {
+    /* Red color for errors */
+    color: #dc3545;
+    
+    /* Removes bullet points */
+    list-style: none;
+    
+    /* Removes default left padding */
+    padding-left: 0;
+    
+    /* Smaller font for errors */
+    font-size: 12px;
+    
+    /* Space above error message */
+    margin-top: 5px;
+}
+
+.errorlist li {
+    /* Each error on its own line */
+    margin-bottom: 3px;
+}
+
+
+/* HELP TEXT - Additional guidance for fields   */
+.help-text {
+    /* Gray color for help text */
+    color: #6c757d;
+    
+    /* Very small font for help text */
+    font-size: 11px;
+    
+    /* Space above help text */
+    margin-top: 5px;
+}
+
+/* REGISTER BUTTON - Submit button styling      */
+/* -------------------------------------------- */
+
+.btn-register {
+    /* Takes full width */
+    width: 100%;
+    
+    /* Space inside button */
+    padding: 12px;
+    
+    /* Blue background */
+    background-color: #007bff;
+    
+    /* White text */
+    color: white;
+    
+    /* Removes default button border */
+    border: none;
+    
+    /* Rounded corners */
+    border-radius: 5px;
+    
+    /* Slightly larger font */
+    font-size: 16px;
+    
+    /* Bold text */
+    font-weight: 500;
+    
+    /* Hand cursor on hover */
+    cursor: pointer;
+    
+    /* Space above button */
+    margin-top: 10px;
+    
+    /* Smooth transition for hover effect */
+    transition: background-color 0.3s ease;
+}
+
+/* -------------------------------------------- */
+/* BUTTON HOVER - When mouse is over button     */
+/* -------------------------------------------- */
+
+.btn-register:hover {
+    /* Darker blue on hover */
+    background-color: #0056b3;
+}
+
+/* -------------------------------------------- */
+/* LOGIN LINK - Link to login page              */
+/* -------------------------------------------- */
+
+.login-link {
+    /* Centers the link */
+    text-align: center;
+    
+    /* Space above the link */
+    margin-top: 20px;
+    
+    /* Standard font size */
+    font-size: 14px;
+}
+
+.login-link a {
+    /* Blue color for link */
+    color: #007bff;
+    
+    /* Removes underline */
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    /* Underline appears on hover */
+    text-decoration: underline;
+}
+
+/* -------------------------------------------- */
+/* ALERT MESSAGES - Django message framework    */
+/* -------------------------------------------- */
+
+.alert {
+    /* Space inside alert */
+    padding: 12px;
+    
+    /* Rounded corners */
+    border-radius: 5px;
+    
+    /* Space below alert */
+    margin-bottom: 20px;
+}
+
+/* Success message - green */
+.alert-success {
+    /* Light green background */
+    background-color: #d4edda;
+    
+    /* Dark green text */
+    color: #155724;
+    
+    /* Green border */
+    border: 1px solid #c3e6cb;
+}
+
+/* Error message - red */
+.alert-error, .alert-danger {
+    /* Light red background */
+    background-color: #f8d7da;
+    
+    /* Dark red text */
+    color: #721c24;
+    
+    /* Red border */
+    border: 1px solid #f5c6cb;
+}
+
+/* Info message - blue */
+.alert-info {
+    /* Light blue background */
+    background-color: #d1ecf1;
+    
+    /* Dark blue text */
+    color: #0c5460;
+    
+    /* Blue border */
+    border: 1px solid #bee5eb;
+}
+
+/* Warning message - yellow */
+.alert-warning {
+    /* Light yellow background */
+    background-color: #fff3cd;
+    
+    /* Dark yellow text */
+    color: #856404;
+    
+    /* Yellow border */
+    border: 1px solid #ffeeba;
+}
+
+/* -------------------------------------------- */
+/* TEXT UTILITIES - Helper classes              */
+/* -------------------------------------------- */
+
+.text-danger {
+    /* Red color for danger text */
+    color: #dc3545;
+}
+
+.text-muted {
+    /* Gray color for muted text */
+    color: #6c757d;
+}
+
+/* -------------------------------------------- */
+/* RESPONSIVE DESIGN - Mobile devices           */
+/* -------------------------------------------- */
+
+@media (max-width: 576px) {
+    /* On small screens (phones) */
+    .register-card {
+        /* Less padding on mobile */
+        padding: 20px;
+    }
+    
+    .register-header h1 {
+        /* Smaller title on mobile */
+        font-size: 20px;
+    }
+    
+    .btn-register {
+        /* Slightly smaller button on mobile */
+        padding: 10px;
+        font-size: 14px;
+    }
+}
